@@ -1,6 +1,6 @@
 # Strategy research report
 
-Run 2026-12-06 08:11 UTC. 15 markets, 4 rules, daily candles (6 years) and 6-hour candles (crypto, 3 years). Costs: 0.1% slippage per side + Trench's 8% fee on wins, x1. Fills at the next bar's open. Paper research, not financial advice.
+Run 2026-12-07 08:57 UTC. 15 markets, 4 rules, daily candles (6 years) and 6-hour candles (crypto, 3 years). Costs: 0.1% slippage per side + Trench's 8% fee on wins, x1. Fills at the next bar's open. Paper research, not financial advice.
 
 A pair passes with 15+ trades (5+ out-of-sample), profit factor > 1.3 in both the first 60% and the last 40% of history, and an out-of-sample return above buy-and-hold. It joins the live signals after passing 5 daily runs in a row and leaves after failing 5 in a row. A rule needs 3+ confirmed markets.
 
@@ -15,12 +15,8 @@ A pair passes with 15+ trades (5+ out-of-sample), profit factor > 1.3 in both th
 | Dip-buy: RSI(2) < 10 above SMA200, exit above SMA5 (long only) | 1d | 15 | 1 | BTC |
 | Dip-buy: RSI(2) < 10 above SMA200, exit above SMA5 (long only) | 6h | 10 | 0 | - |
 
-## Selected for live signals
+## Nothing selected
 
-| Market (Trench) | Rule | TF | Trades | Win rate | PF in / out | Out-of-sample return vs hold | Max drawdown | Passed today |
-|---|---|---|---|---|---|---|---|---|
-| AVAX | trend_ema50_200 | 1d | 57 | 30% | 1.69 / 1.90 | +105% vs -85% | -57% | yes |
-| BTC | trend_ema50_200 | 1d | 74 | 27% | 2.86 / 1.75 | +80% vs -24% | -63% | yes |
-| XRP | trend_ema50_200 | 1d | 56 | 16% | 0.05 / 1.92 | +47% vs +71% | -179% | no |
+No rule is confirmed on enough markets. No live signals until one is.
 
 These are past results with simulated fills. Real fills, holding fees and gaps will differ. Many rule/market pairs were tested, so some passes can still be luck; that's why a rule needs 3+ markets and a 5-day streak.
