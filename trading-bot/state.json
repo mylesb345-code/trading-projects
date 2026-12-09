@@ -1,8 +1,8 @@
 {
   "coins": {
     "AVAX-USD": {
-      "last_candle": 1796601600,
-      "last_close": 5.568,
+      "last_candle": 1796688000,
+      "last_close": 5.678,
       "paper": {
         "entry_price": 8.645,
         "entry_time": 1794182400,
@@ -15,8 +15,8 @@
       ]
     },
     "BTC-USD": {
-      "last_candle": 1796601600,
-      "last_close": 47399.07,
+      "last_candle": 1796688000,
+      "last_close": 47283.62,
       "paper": {
         "entry_price": 62981.71,
         "entry_time": 1794960000,
@@ -29,8 +29,8 @@
       ]
     },
     "ETH-USD": {
-      "last_candle": 1796601600,
-      "last_close": 1441.86,
+      "last_candle": 1796688000,
+      "last_close": 1428.19,
       "paper": {
         "entry_price": 1834.54,
         "entry_time": 1794700800,
@@ -43,8 +43,8 @@
       ]
     },
     "SOL-USD": {
-      "last_candle": 1796601600,
-      "last_close": 59.1,
+      "last_candle": 1796688000,
+      "last_close": 59.66,
       "paper": {
         "entry_price": 70.25,
         "entry_time": 1794614400,
@@ -57,8 +57,8 @@
       ]
     },
     "XRP-USD": {
-      "last_candle": 1796601600,
-      "last_close": 0.7871,
+      "last_candle": 1796688000,
+      "last_close": 0.7884,
       "paper": {
         "entry_price": 1.3074,
         "entry_time": 1792627200,
