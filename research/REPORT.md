@@ -1,6 +1,6 @@
 # Strategy research report
 
-Run 2026-12-09 11:59 UTC. 15 markets, 4 rules, daily candles (6 years) and 6-hour candles (crypto, 3 years). Costs: 0.1% slippage per side + Trench's 8% fee on wins, x1. Fills at the next bar's open. Paper research, not financial advice.
+Run 2026-12-10 14:52 UTC. 15 markets, 4 rules, daily candles (6 years) and 6-hour candles (crypto, 3 years). Costs: 0.1% slippage per side + Trench's 8% fee on wins, x1. Fills at the next bar's open. Paper research, not financial advice.
 
 A pair passes with 15+ trades (5+ out-of-sample), profit factor > 1.3 in both the first 60% and the last 40% of history, and an out-of-sample return above buy-and-hold. It joins the live signals after passing 5 daily runs in a row and leaves after failing 5 in a row. A rule needs 3+ confirmed markets.
 
