@@ -40,3 +40,4 @@ run_at,symbol,date,close,fast_prev,slow_prev,fast,slow,action,qty,reason,order_i
 2026-12-22 20:32 EST,AAPL,2026-12-22,nan,344.8705001831055,345.4794989013672,nan,nan,HOLD,0,no crossover between the last two days,,
 2026-12-23 20:39 EST,AAPL,2026-12-23,nan,344.4935012817383,345.49607666015623,nan,nan,HOLD,0,no crossover between the last two days,,
 2026-12-24 20:30 EST,AAPL,2026-12-24,nan,343.91150054931643,345.5244586181641,nan,nan,HOLD,0,no crossover between the last two days,,
+2026-12-25 20:27 EST,AAPL,2026-12-24,345.6700134277344,343.91150054931643,345.5244586181641,343.41600189208987,345.58386657714846,HOLD,0,no crossover between the last two days,,
