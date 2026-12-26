@@ -1,4 +1,56 @@
 {
- "generated": "2026-12-25 06:58 UTC",
- "selected": []
+ "generated": "2026-12-26 06:40 UTC",
+ "selected": [
+  {
+   "rule": "trend_ema50_200",
+   "tf": "1d",
+   "symbol": "AVAX-USD",
+   "trench": "AVAX",
+   "source": "coinbase",
+   "name": "Avalanche",
+   "trades": 57,
+   "pf_in": 1.6857056600237121,
+   "pf_out": 1.9936067098981936,
+   "ret_out": 1.0051994943068001,
+   "hold_out": -0.7575807110747854,
+   "max_dd": -0.5743480552937426,
+   "win_rate": 0.2982456140350877,
+   "out_of_sample_from": "2025-02-08",
+   "passed_today": true
+  },
+  {
+   "rule": "trend_ema50_200",
+   "tf": "1d",
+   "symbol": "BTC-USD",
+   "trench": "BTC",
+   "source": "coinbase",
+   "name": "Bitcoin",
+   "trades": 74,
+   "pf_in": 2.2699679704348297,
+   "pf_out": 1.9287432770927215,
+   "ret_out": 0.6047703198927845,
+   "hold_out": -0.26919493642692505,
+   "max_dd": -0.6260438594923468,
+   "win_rate": 0.2702702702702703,
+   "out_of_sample_from": "2024-07-29",
+   "passed_today": true
+  },
+  {
+   "rule": "trend_ema50_200",
+   "tf": "1d",
+   "symbol": "XRP-USD",
+   "trench": "XRP",
+   "source": "coinbase",
+   "name": "XRP",
+   "trades": 47,
+   "pf_in": 1.393639593197122,
+   "pf_out": 2.086807230961822,
+   "ret_out": 0.7139260913277401,
+   "hold_out": -0.6906651549508692,
+   "max_dd": -0.7156102005021326,
+   "win_rate": 0.14893617021276595,
+   "out_of_sample_from": "2025-10-27",
+   "passed_today": true
+  }
+ ]
 }
